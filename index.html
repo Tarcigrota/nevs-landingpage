@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEVS Oficial</title>
+<meta name="description" content="Site oficial de Nevs, cantor, compositor e diretor musical de Nilópolis (RJ). R&B, rap, funk e pop em diálogo com a música brasileira.">
+<meta property="og:title" content="NEVS Oficial">
+<meta property="og:description" content="Cantor, compositor e diretor musical da Baixada Fluminense. Ouça AFTER, o novo EP.">
+<meta property="og:image" content="assets/fotos/nevs-sofa-azul.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Sans:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: the official site of an independent artist, confident and warm
+   IDEA the year-end streaming card turned into a record sleeve: night ground, lavender figures, a holographic swirl
+   PICTURE Nevs in a tall arch frame over a hand-drawn swirl, the 2026 numbers beside him like the card
+   COLOUR night #131118 dominant, lavender #c4beff support, #FF7537 accent with its tint #FFD9C4 and deep shade #2A1710 (his shirt, the AFTER sun)
+   TYPE Archivo condensed 900 for the name and figures + Instrument Sans for text
+   LAYOUT laptop: text and stats left, arch picture right; phone: name, picture, stats, then bands */
+:root{color-scheme:dark;--bg:#131118;--bg2:#1c1922;--ink:#f3f1fa;--mute:#b3aec2;--lav:#c4beff;--or:#FF7537;--peach:#FFD9C4;--or2:#FFA97E;--warm:#2A1710;--lime:#d9f26a;--dark:#131118;--line:rgba(255,255,255,.12)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+figure{margin:0}
+a{color:inherit}
+h1,h2,h3,.fig-n{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:72%;font-weight:900;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2,h3{font-family:Montserrat,"Instrument Sans",sans-serif;font-stretch:normal;font-weight:800;letter-spacing:-.025em;line-height:1.08}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h3{font-size:22px;font-weight:700;letter-spacing:-.015em}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.btn.solid{background:var(--lav);border-color:var(--lav);color:var(--dark)}
+.btn.ghost{color:var(--ink)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:34em}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-stretch:70%;font-size:30px;text-decoration:none;color:var(--lav);margin-right:auto}
+.menu{display:flex;gap:4px;flex-wrap:wrap}
+.menu a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px;color:var(--mute)}
+.menu a:hover{color:var(--ink);background:var(--bg2)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(32px,5vw,72px)}
+.name{font-size:clamp(96px,14vw,200px);line-height:.82;color:var(--lav);font-stretch:62%;letter-spacing:-.02em;margin-bottom:22px}
+.roles{font-size:clamp(20px,2vw,26px);font-weight:600;margin-bottom:10px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.card{margin-top:32px;background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:24px 28px 26px}
+.card-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:15px;margin-bottom:10px}
+.card-h b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px}
+.stat{text-align:center;padding:10px 0}
+.fig-n{display:block;font-size:clamp(42px,4.6vw,70px);color:var(--lav);line-height:.95;white-space:nowrap}
+.stat span:last-child{color:var(--ink);font-size:18px}
+.art{position:relative;aspect-ratio:4/5;max-height:760px;width:100%}
+.art svg{position:absolute;inset:-12% -30% -6% -30%;width:160%;height:118%;z-index:0}
+.arch{position:absolute;inset:6% 14% 2%;border-radius:999px 999px 32px 32px;overflow:hidden;z-index:1;box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--lav)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.swirl{transform-origin:50% 50%;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#inicio{overflow:clip}
+/* release */
+.release{background:var(--peach);color:var(--dark)}
+.release .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.release img{border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);width:100%}
+.release p{font-size:19px;max-width:32em}
+.release .tag{font-weight:600;margin-bottom:14px}
+.release .btn.solid{background:var(--or);border-color:var(--or);color:var(--dark)}
+.release .btn.ghost{color:var(--dark)}
+.release h2{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:900;letter-spacing:-.01em;line-height:1.02;font-size:clamp(64px,10vw,140px);font-stretch:62%;margin-bottom:18px}
+/* bio */
+.bio{background:var(--lav);color:var(--dark)}
+.bio .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
+.bio-pic{position:sticky;top:96px;align-self:start}
+.bio-pic img{border-radius:24px;width:100%;aspect-ratio:1;object-fit:cover}
+.bio-pic figcaption{font-size:14px;margin-top:10px;color:#3d3852}
+.bio h2{margin-bottom:28px}
+.bio p{font-size:18px;max-width:38em}
+.bio .first-p{font-size:clamp(21px,2vw,25px);line-height:1.45;font-weight:500}
+.tl{list-style:none;margin:36px 0 0;padding:0;border-top:2px solid var(--dark)}
+.tl li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(19,17,24,.25)}
+.tl b{font-family:Archivo,sans-serif;font-stretch:72%;font-weight:900;font-size:26px;line-height:1.1}
+/* discografia */
+.disc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-bottom:44px}
+.top5 h3{margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row small{grid-column:1/-1;color:var(--mute);font-size:14px}
+.row .v{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mute)}
+.bar{grid-column:1/-1;height:6px;background:var(--bg2);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--lav);border-radius:6px}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--lav);color:var(--dark);border-color:var(--lav)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:28px 22px}
+.rel{text-decoration:none;display:block}
+.rel img{border-radius:12px;aspect-ratio:1;width:100%;object-fit:cover;transition:transform .2s}
+.rel:hover img{transform:translateY(-4px)}
+.rel b{display:block;margin-top:12px;font-weight:600;line-height:1.3}
+.rel span{color:var(--mute);font-size:14px}
+/* clipes */
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.clip{text-decoration:none}
+.thumb{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.clip:hover .thumb img{transform:scale(1.04)}
+.play{position:absolute;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:var(--or);display:grid;place-items:center}
+.clip b{display:block;margin-top:12px;font-weight:600}
+.clip span{color:var(--mute);font-size:14px}
+/* galeria */
+.gal-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.strip figure{flex:0 0 auto;margin:0;scroll-snap-align:start;width:min(420px,78vw)}
+.strip img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:18px}
+/* redes */
+.social{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:36px}
+.net{display:flex;align-items:center;gap:16px;min-height:88px;padding:18px 20px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,transform .15s}
+.net:hover{border-color:var(--lav);transform:translateY(-2px)}
+.net svg{flex:none;width:38px;height:38px;color:var(--lav)}
+.net b{display:block;font-weight:600}
+.net span{color:var(--mute);font-size:15px}
+/* contato */
+.contact{background:var(--warm);color:var(--ink);border-top:1px solid var(--line)}
+.contact .mail{color:var(--or2)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.mail{font-family:Archivo,sans-serif;font-weight:900;font-stretch:72%;font-size:clamp(30px,4.2vw,54px);overflow-wrap:anywhere;line-height:1.05;margin:18px 0 22px;display:block;text-decoration:none}
+.contact .btn.solid{background:var(--or);border-color:var(--or);color:var(--dark)}
+.contact .btn.ghost{color:var(--ink)}
+.why{list-style:none;margin:0;padding:0;border-top:2px solid var(--or)}
+.why li{padding:18px 0;border-bottom:1px solid rgba(255,117,55,.22)}
+.why a{color:var(--or2)}
+.why p{color:var(--mute)}
+.why a{font-weight:600}
+.why p{margin:4px 0 0;font-size:16px}
+.copied{font-size:15px;min-height:1.6em;margin-top:10px}
+footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer .logo{font-size:40px;margin:0}
+@media(max-width:960px){html{scroll-padding-top:118px}.nav .wrap{flex-wrap:wrap;gap:0 12px;padding-bottom:6px}.nav .menu{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-12px}.menu a{flex:none;padding:10px 12px}.hero{grid-template-columns:minmax(0,1fr)}.art{max-width:520px;margin:0 auto;order:-1}.hero-txt{display:contents}.hero .ttl{order:-2}.clips{grid-template-columns:minmax(0,1fr)}.disc-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.release .wrap,.bio .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.bio-pic{position:static}.bio-pic img{aspect-ratio:4/3;object-position:50% 35%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.nav .btn{display:none}}
+@media(max-width:420px){.nav .menu{justify-content:space-between;margin-inline:-6px}.nav .menu a{font-size:14px;padding:10px 6px}.card{padding:18px 16px}.tl li{grid-template-columns:4.2em minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.swirl{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Nevs, início">NEVS</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#biografia">Biografia</a>
+      <a href="#discografia">Discografia</a>
+      <a href="#redes">Redes oficiais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn solid" href="https://open.spotify.com/artist/4x9tonVUuhOmOuDCpSQUjV" target="_blank" rel="noopener">Ouvir no Spotify</a>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="band">
+  <div class="wrap hero">
+    <div class="hero-txt">
+      <div class="ttl">
+        <h1 class="name">NEVS</h1>
+        <p class="roles">Cantor, compositor e diretor musical</p>
+        <p class="lede">Cria de Nilópolis, na Baixada Fluminense. R&amp;B, rap, funk e pop em conversa com a MPB: som urbano, preto e brasileiro.</p>
+        <div class="ctas">
+          <a class="btn solid" href="https://onerpm.link/afterep" target="_blank" rel="noopener">Ouvir AFTER, o novo EP</a>
+          <a class="btn ghost" href="#biografia">Conheça a trajetória</a>
+        </div>
+      </div>
+      <div class="card" aria-label="Retrospectiva 2026 no Spotify">
+        <div class="card-h"><b>Nevs em 2026 no Spotify</b><span>Retrospectiva Spotify for Artists</span></div>
+        <div class="stats">
+          <div class="stat"><span class="fig-n">17 mil</span><span>ouvintes</span></div>
+          <div class="stat"><span class="fig-n">1,8 mil</span><span>horas ouvidas</span></div>
+          <div class="stat"><span class="fig-n">40,8 mil</span><span>streams</span></div>
+          <div class="stat"><span class="fig-n">84</span><span>países</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4beff"/><stop offset=".45" stop-color="#d9f26a"/><stop offset="1" stop-color="#6d5cff"/></linearGradient>
+          <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7537"/><stop offset=".5" stop-color="#c4beff"/><stop offset="1" stop-color="#2b2350"/></linearGradient>
+        </defs>
+        <g class="swirl" id="sw"></g>
+      </svg>
+      <div class="arch"><img src="assets/fotos/nevs-sofa-azul.webp" width="2048" height="2560" alt="Nevs sentado no chão em frente a um sofá azul, de boné e camiseta roxa" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band release" aria-labelledby="after-t">
+  <div class="wrap">
+    <img src="assets/capas/after.webp" width="640" height="640" alt="Capa do EP AFTER: Nevs caminhando numa rua com placa de atenção" loading="lazy">
+    <div>
+      <p class="tag">Lançamento · EP · 2026</p>
+      <h2 id="after-t">AFTER</h2>
+      <p>Seis faixas feitas em parceria com EricBeatz, Bao e Donnar. Depois da festa, o R&amp;B de Nevs desacelera e encontra a bossa nova: groove de madrugada, violão e voz no ouvido.</p>
+      <div class="ctas">
+        <a class="btn solid" href="https://onerpm.link/afterep" target="_blank" rel="noopener">Ouvir em todas as plataformas</a>
+        <a class="btn ghost" href="https://open.spotify.com/album/4mAR1rhFjUjp08iPCQSotw" target="_blank" rel="noopener">Abrir no Spotify</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="biografia" class="band bio">
+  <div class="wrap">
+    <figure class="bio-pic">
+      <img src="assets/fotos/nevs-retrato-laranja.webp" width="2560" height="2560" alt="Retrato de Nevs de camiseta laranja, olhando para o lado, entre árvores" loading="lazy">
+      <figcaption>Nilópolis, Baixada Fluminense (RJ)</figcaption>
+    </figure>
+    <div>
+      <h2>Biografia</h2>
+      <p class="first-p">Nevs é cantor, compositor e artista multidisciplinar, nascido e criado em Nilópolis, na Baixada Fluminense. Sua música atravessa R&amp;B, rap, funk e pop em diálogo constante com a música brasileira, e constrói uma obra que liga ancestralidade e presente, identidade e pertencimento.</p>
+      <p>A estreia veio em 2019 com “Jovens”, single de recorte político e social, seguido pelo EP “Coisa de Preto”: cinco faixas sobre racismo, hipersexualização, a solidão do povo preto e a resistência de todo dia. Em 2022, o EP “Manifesto” subiu o tom contra a violência social, a hipocrisia religiosa e a omissão do Estado diante da população preta e LGBTQIA+. No ano seguinte, o single duplo “Gostoso Demais / Vacilação” abriu uma fase mais pop, leve e sensual.</p>
+      <p>Em 2024 chegou “A Festa Nunca Acaba”, álbum colaborativo que mergulha no R&amp;B contemporâneo e no neo-soul, com referências e citações a Gal Costa, Djavan, Tim Maia, Chico Buarque, Caetano Veloso e Jards Macalé. Em 2026, o EP “AFTER”, feito com EricBeatz, Bao e Donnar, trouxe a bossa nova para dentro do seu som.</p>
+      <p>Além da carreira autoral, Nevs atua como compositor e diretor musical, e já pisou no palco do teatro musical. Em setembro de 2026 assinou a direção musical de “Izy Canta Gal”, espetáculo em homenagem a Gal Costa estrelado por Izy Castelano, com estreia no Teatro Firjan SESI Caxias.</p>
+      <p>Com mais de 250 mil streams no Spotify, segue construindo uma trajetória independente e plural, com a brasilidade no centro da sua identidade artística.</p>
+      <ol class="tl" aria-label="Linha do tempo">
+        <li><b>2019</b><span>Single “Jovens” e EP de estreia “Coisa de Preto”</span></li>
+        <li><b>2022</b><span>EP “Manifesto”, seis faixas abertamente políticas</span></li>
+        <li><b>2023</b><span>“Gostoso Demais / Vacilação” inaugura a fase pop</span></li>
+        <li><b>2024</b><span>Álbum colaborativo “A Festa Nunca Acaba”</span></li>
+        <li><b>2026</b><span>EP “AFTER” com EricBeatz, Bao e Donnar</span></li>
+        <li><b>Set 2026</b><span>Direção musical de “Izy Canta Gal”, no Teatro Firjan SESI Caxias</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="discografia" class="band">
+  <div class="wrap">
+    <div class="disc-top">
+      <div>
+        <h2>Discografia</h2>
+        <p class="lede" style="margin-top:16px">Da estreia política de 2019 ao R&amp;B com bossa de 2026: 16 lançamentos, entre álbum, EPs e singles. Toque na capa para ouvir.</p>
+      </div>
+      <div class="top5">
+        <h3>Mais ouvidas no Spotify</h3>
+        <div id="top"></div>
+        <p class="note">Plays acumulados no Spotify, dezembro de 2026.</p>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Filtrar lançamentos">
+      <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+      <button class="chip" data-f="Álbum" aria-pressed="false">Álbum</button>
+      <button class="chip" data-f="EP" aria-pressed="false">EPs</button>
+      <button class="chip" data-f="Single" aria-pressed="false">Singles</button>
+    </div>
+    <div class="grid" id="grid"></div>
+
+    <h3 style="margin-top:72px;font-size:clamp(30px,3.4vw,44px)">Clipes</h3>
+    <div class="clips">
+      <a class="clip" href="https://youtu.be/GKFCazRzqLU" target="_blank" rel="noopener"><div class="thumb"><img src="assets/clipes/romantico.webp" width="1280" height="720" alt="" loading="lazy"><span class="play"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1l17 10L2 21z" fill="#131118"/></svg></span></div><b>Romântico</b><span>Visualizer</span></a>
+      <a class="clip" href="https://youtu.be/pOFGfLXWVFw" target="_blank" rel="noopener"><div class="thumb"><img src="assets/clipes/gostoso-demais.webp" width="1280" height="720" alt="" loading="lazy"><span class="play"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1l17 10L2 21z" fill="#131118"/></svg></span></div><b>Gostoso Demais / Vacilação</b><span>Videoclipe</span></a>
+      <a class="clip" href="https://youtu.be/38tjagX_FG8" target="_blank" rel="noopener"><div class="thumb"><img src="assets/clipes/por-causa-de-voce.webp" width="1280" height="720" alt="" loading="lazy"><span class="play"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1l17 10L2 21z" fill="#131118"/></svg></span></div><b>Por Causa de Você</b><span>Lyric video</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2)" aria-labelledby="gal-t">
+  <div class="wrap">
+    <div class="gal-h">
+      <h2 id="gal-t">Fotos</h2>
+      <div class="arrows"><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Próxima foto">→</button></div>
+    </div>
+    <div class="strip" id="strip" tabindex="0" aria-label="Galeria de fotos">
+      <figure><img src="assets/fotos/nevs-azulejo.webp" width="1692" height="2560" alt="Nevs sorrindo, de camisa branca, caminhando em frente a uma parede de azulejos" loading="lazy"></figure>
+      <figure><img src="assets/fotos/nevs-sorriso.webp" width="1700" height="2560" alt="Retrato de Nevs sorrindo com camisa xadrez preta e branca e correntes prateadas" loading="lazy"></figure>
+      <figure><img src="assets/fotos/nevs-parque.webp" width="1700" height="2560" alt="Nevs de corpo inteiro num parque, com camiseta laranja e calça preta" loading="lazy"></figure>
+      <figure><img src="assets/fotos/nevs-sofa-azul.webp" width="2048" height="2560" alt="Nevs sentado diante de um sofá azul" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="redes" class="band">
+  <div class="wrap">
+    <h2>Redes oficiais</h2>
+    <p class="lede" style="margin-top:16px">Lançamentos, bastidores e agenda saem primeiro por aqui.</p>
+    <div class="social">
+      <a class="net" href="https://open.spotify.com/artist/4x9tonVUuhOmOuDCpSQUjV" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="20" cy="20" r="17" fill="currentColor" stroke="none"/><path d="M10.5 15.5c6.5-2 13.5-1.4 19 1.6M11.5 21c5.4-1.5 11-1 15.6 1.4M12.6 26.2c4.2-1.1 8.4-.7 12 1" stroke="#131118"/></svg><span><b>Spotify</b><span>Nevs</span></span></a>
+      <a class="net" href="https://instagram.com/o.nevs" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><rect x="4" y="4" width="32" height="32" rx="9"/><circle cx="20" cy="20" r="7.5"/><circle cx="29" cy="11" r="1.6" fill="currentColor" stroke="none"/></svg><span><b>Instagram</b><span>@o.nevs</span></span></a>
+      <a class="net" href="https://youtube.com/c/NEVSoficial" target="_blank" rel="noopener"><svg viewBox="0 0 40 40"><rect x="2" y="7" width="36" height="26" rx="8" fill="currentColor"/><path d="M16 13.5l11 6.5-11 6.5z" fill="#131118"/></svg><span><b>YouTube</b><span>NEVSoficial</span></span></a>
+      <a class="net" href="https://x.com/nevsoficial" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M7 6h7l19 28h-7zM33 6L21.5 19M7 34l11.5-13"/></svg><span><b>X</b><span>@nevsoficial</span></span></a>
+      <a class="net" href="https://linktr.ee/nevsoficial" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M20 4v32M8 10l24 14M32 10L8 24"/></svg><span><b>Linktree</b><span>Todos os links</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="band contact">
+  <div class="wrap">
+    <div>
+      <h2>Contato</h2>
+      <a class="mail" href="mailto:nevsoficial@gmail.com">nevsoficial@gmail.com</a>
+      <div class="ctas" style="margin-top:0">
+        <a class="btn solid" href="mailto:nevsoficial@gmail.com?subject=Contato%20%E2%80%93%20Nevs">Enviar e-mail</a>
+        <button class="btn ghost" id="copy" type="button" style="background:none;font:inherit;font-weight:600;cursor:pointer">Copiar endereço</button>
+      </div>
+      <p class="copied" id="copied" aria-live="polite"></p>
+    </div>
+    <ul class="why">
+      <li><a href="mailto:nevsoficial@gmail.com?subject=Show%20%2F%20Evento%20%E2%80%93%20Nevs">Shows e eventos</a><p>Contratação para casas, festivais, festas e eventos corporativos.</p></li>
+      <li><a href="mailto:nevsoficial@gmail.com?subject=Feat%20%2F%20Composi%C3%A7%C3%A3o%20%E2%80%93%20Nevs">Feats, composição e direção musical</a><p>Parcerias, encomendas de repertório e direção de espetáculos.</p></li>
+      <li><a href="mailto:nevsoficial@gmail.com?subject=Imprensa%20%E2%80%93%20Nevs">Imprensa</a><p>Entrevistas, pautas, press kit e materiais de divulgação.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio">NEVS</a>
+    <span>Música independente da Baixada Fluminense para o Brasil · © 2026 Nevs</span>
+    <nav class="menu" aria-label="Rodapé" style="display:flex"><a href="#biografia">Biografia</a><a href="#discografia">Discografia</a><a href="#redes">Redes</a><a href="#contato">Contato</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+const rel=[
+ ["After","EP",2026,"after","4mAR1rhFjUjp08iPCQSotw"],
+ ["Romântico","Single",2026,"romantico","1tfZHat8fOPqMSl34rKVAi"],
+ ["Por Causa de Você","Single",2026,"por-causa-de-voce","5EM6kNF9KHoJztPAmoFIdG"],
+ ["Alívio (Remix)","Single",2025,"alivio-remix","5eWIXPq6ZDKJbYuN3Kc6Xv"],
+ ["A Festa Nunca Acaba","Álbum",2024,"a-festa-nunca-acaba","48nRLuOe6ggUeRjjSZsfUb"],
+ ["Sossego","Single",2024,"sossego","1K1dsKIKJeQ28qn9TDMkM3"],
+ ["Fa-Tal (Tipo Gal)","Single",2024,"fa-tal","0wNJriRqOdkhdxVYm6QKaj"],
+ ["All Night","Single",2024,"all-night","1RMWrx4LlZKqSBFYetWFfr"],
+ ["Gostoso Demais / Vacilação","Single",2023,"gostoso-demais","7dmLm0chsEvHp1ZZl4e5YU"],
+ ["tudo por você (tipo pixote)","Single",2023,"tudo-por-voce","4zQihnvBaehZAK0svGGAcz"],
+ ["Manifesto","EP",2022,"manifesto","2M8vbokLfzElkvJmiFO7Vs"],
+ ["Nossa História","Single",2020,"nossa-historia","3iZlnlnO6JUITDCyqa5JA9"],
+ ["Calma","Single",2020,"calma","7rKbwBJV3nkmjbaGYdIYg5"],
+ ["Cachorrada","Single",2020,"cachorrada","74sqR6ewJxD9RvfLYwvfAk"],
+ ["Coisa de Preto","EP",2019,"coisa-de-preto","1GuZAGDQmlnKs9J5rfCeEx"],
+ ["Jovens","Single",2019,"jovens","38LQ40LheqC4Kl7ue88wrf"]
+];
+const top=[
+ ["All Night","Nevs, EricBeatz, Bao, CRIS., Izy Castelano",11378],
+ ["Alívio (Remix)","Nevs, Donnar, Bistrô, CRIS., Bao, EricBeatz",11273],
+ ["Não Dói","Nevs, EricBeatz, Bao, CRIS., UMZÉ",11138],
+ ["Romântico","Nevs, UMZÉ, CRIS., Bao, EricBeatz, Donnar",6064],
+ ["Por Causa de Você","Nevs, VALLADA, CRIS., Bao, EricBeatz, Donnar",5156]
+];
+const grid=document.getElementById('grid');
+const render=f=>{grid.innerHTML=rel.filter(r=>f==='todos'||r[1]===f).map(r=>`<a class="rel" href="https://open.spotify.com/album/${r[4]}" target="_blank" rel="noopener"><img src="assets/capas/${r[3]}.webp" width="640" height="640" alt="Capa de ${r[0]}" loading="lazy"><b>${r[0]}</b><span>${r[1]} · ${r[2]}</span></a>`).join('')};
+render('todos');
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render(b.dataset.f)}));
+const max=Math.max(...top.map(t=>t[2]));
+document.getElementById('top').innerHTML=top.map(t=>`<div class="row"><b>${t[0]}</b><span class="v">${t[2].toLocaleString('pt-BR')}</span><small>${t[1]}</small><span class="bar"><i style="width:${(t[2]/max*100).toFixed(1)}%"></i></span></div>`).join('');
+/* swirl: faixas holográficas atrás do retrato */
+const sw=document.getElementById('sw');let s=7,rnd=()=>(s=s*16807%2147483647)/2147483647,out='';
+for(let i=0;i<9;i++){const rx=200+i*22,ry=120+i*22,rot=-35+i*9+rnd()*8,w=18+rnd()*26;out+=`<ellipse cx="${400+rnd()*30-15}" cy="${380+rnd()*30-15}" rx="${rx}" ry="${ry}" transform="rotate(${rot.toFixed(1)} 400 400)" fill="none" stroke="url(#${i%2?'g2':'g1'})" stroke-width="${w.toFixed(1)}" stroke-linecap="round" stroke-dasharray="${(rx*2.2).toFixed(0)} ${(rx*1.4).toFixed(0)}" opacity="${(0.85-i*0.06).toFixed(2)}"/>`}
+sw.innerHTML=out;
+const strip=document.getElementById('strip');
+const step=d=>{const f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+18),behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+const msg=document.getElementById('copied');
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('nevsoficial@gmail.com');msg.textContent='Endereço copiado.'}catch(e){msg.textContent='Não deu para copiar. O endereço é nevsoficial@gmail.com'}});
+}
+</script>
+</body>
+</html>
