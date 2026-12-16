@@ -17,10 +17,10 @@
 /* VOICE occasion: the official site of an independent artist, confident and warm
    IDEA a record on a turntable: the page opens as an LP sleeve and becomes a picture disc when touched
    PICTURE Nevs full screen, static; on hover or tap the photo closes into a spinning disc and the tonearm lands
-   COLOUR black and white in full-width bands; blue #6495ED only on details (buttons, bars, label, needle)
+   COLOUR black and white in full-width bands; soft grey for buttons and rules; blue #6495ED only on the menu record, Spotify bars, play buttons and social icons
    TYPE Instrument Sans only, small medium-weight headings
    LAYOUT full-screen sleeve, then the music (EP with player, discography, videos), then bio, photos, links, contact */
-:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#171717;--ink:#fff;--mute:#b8b8b8;--azul:#6495ED;--azul2:#6495ED;--line:rgba(255,255,255,.16)}
+:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#171717;--ink:#fff;--mute:#b8b8b8;--azul:#6495ED;--cinza:#d4d4d4;--foco:#8a8a8a;--line:rgba(255,255,255,.16)}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -36,8 +36,8 @@ p{margin:0 0 1em}
 .band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--azul2);outline-offset:3px}
-.btn.solid{background:var(--azul);border-color:var(--azul);color:#0a0a0a}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.btn.solid{background:var(--cinza);border-color:var(--cinza);color:#0a0a0a}
 .btn.ghost{color:inherit}
 .lede{font-size:17px;color:var(--mute);max-width:34em}
 /* topo e menu suspenso */
@@ -64,7 +64,7 @@ p{margin:0 0 1em}
 .susp a{display:flex;align-items:center;gap:10px;min-height:42px;padding:0 14px;border-radius:12px;text-decoration:none;font:500 15px/1.2 "Instrument Sans",sans-serif;color:rgba(255,255,255,.82)}
 .susp a:hover,.susp a:focus-visible{background:rgba(255,255,255,.1);color:#fff}
 .susp a.forte,.susp a.ouvir{font-weight:600;color:#fff}
-.susp a.forte::after,.susp a.ouvir::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--azul);margin-left:auto}
+.susp a.forte::after,.susp a.ouvir::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--cinza);margin-left:auto}
 /* celular: sobre a capa o menu abre embaixo, longe do rosto */
 @media(max-aspect-ratio:1/1){.nav:not(.solida) .susp{position:fixed;inset:auto max(5vw,16px) max(22px,env(safe-area-inset-bottom,0px));width:auto;transform:translateY(8px)}.nav:not(.solida) .susp.aberto{transform:none}}
 .menu{display:flex;gap:4px;flex-wrap:wrap}
@@ -90,9 +90,9 @@ p{margin:0 0 1em}
 .braco g{transform-origin:100px 100px;transform:rotate(-13deg);transition:transform 1s cubic-bezier(.45,0,.2,1)}
 .disco.agulha .braco g{transform:rotate(20deg);transition-delay:.85s}
 .capa-pe{position:absolute;z-index:2;inset:auto 0 0;display:flex;justify-content:flex-end;padding:0 max(5vw,16px) max(22px,env(safe-area-inset-bottom,0px))}
-.ir{min-height:46px;white-space:nowrap;padding:0 22px;display:inline-flex;align-items:center;border-radius:999px;background:var(--azul);color:#0a0a0a;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s}
-.ir:hover{background:#86adf2}
-.capa:has(#girar:focus-visible){outline:3px solid var(--azul);outline-offset:-6px}
+.ir{min-height:46px;white-space:nowrap;padding:0 22px;display:inline-flex;align-items:center;border-radius:999px;background:var(--cinza);color:#0a0a0a;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s}
+.ir:hover{background:#fff}
+.capa:has(#girar:focus-visible){outline:3px solid var(--foco);outline-offset:-6px}
 @media(max-aspect-ratio:1/1){.capa-pe{justify-content:center}}
 @media(max-aspect-ratio:1/1){.braco{--px:.97;--py:-1.15}.disco.agulha .braco g{transform:rotate(14deg)}}
 /* lançamento */
@@ -103,7 +103,7 @@ p{margin:0 0 1em}
 .release p{font-size:17px;max-width:32em}
 .release h2{font-size:clamp(32px,3.4vw,46px);margin-bottom:14px}
 .player{display:block;width:100%;border:0;border-radius:12px;background:#171717;margin-top:24px}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin:18px 0 0;border-top:1px solid var(--azul);padding-top:22px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin:18px 0 0;border-top:1px solid var(--cinza);padding-top:22px}
 .fig-n{display:block;font-size:clamp(26px,2.7vw,36px);white-space:nowrap}
 .stat span:last-child{color:var(--mute);font-size:17px}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -114,10 +114,6 @@ p{margin:0 0 1em}
 .bio-pic img{border-radius:24px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 62%}
 .bio h2{margin-bottom:28px}
 .bio p{font-size:17px;max-width:38em}
-.bio .first-p{font-size:19px;line-height:1.55;font-weight:500}
-.tl{list-style:none;margin:36px 0 0;padding:0;border-top:2px solid #000}
-.tl li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.25)}
-.tl b{font-weight:600;font-size:17px}
 /* discografia */
 .disc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin:64px 0}
 .disc-cab{margin-bottom:32px}
@@ -130,7 +126,7 @@ p{margin:0 0 1em}
 .note{font-size:14px;color:var(--mute);margin-top:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .chip{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--azul);color:#0a0a0a;border-color:var(--azul)}
+.chip[aria-pressed=true]{background:var(--cinza);color:#0a0a0a;border-color:var(--cinza)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:28px 22px}
 .rel{text-decoration:none;display:block}
 .rel img{border-radius:12px;aspect-ratio:1;width:100%;object-fit:cover;transition:transform .2s}
@@ -156,17 +152,17 @@ p{margin:0 0 1em}
 /* redes */
 .social{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:36px}
 .net{display:flex;align-items:center;gap:16px;min-height:88px;padding:18px 20px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,transform .15s}
-.net:hover{border-color:var(--azul2);transform:translateY(-2px)}
-.net svg{flex:none;width:38px;height:38px;color:var(--azul2)}
+.net:hover{border-color:var(--cinza);transform:translateY(-2px)}
+.net svg{flex:none;width:38px;height:38px;color:var(--azul)}
 .net b{display:block;font-weight:600}
 .net span{color:var(--mute);font-size:15px}
 /* contato */
 .contact{background:#fff;color:#000}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .mail{font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:-.01em;overflow-wrap:anywhere;margin:14px 0 22px;display:block;text-decoration:none}
-.why{list-style:none;margin:0;padding:0;border-top:2px solid var(--azul)}
+.why{list-style:none;margin:0;padding:0;border-top:2px solid var(--cinza)}
 .why li{padding:18px 0;border-bottom:1px solid #d4d4d4}
-.why a{font-weight:600;text-decoration-color:var(--azul);text-decoration-thickness:2px;text-underline-offset:5px}
+.why a{font-weight:600;text-decoration-color:var(--cinza);text-decoration-thickness:2px;text-underline-offset:5px}
 .why p{color:#555}
 .why a{font-weight:600}
 .why p{margin:4px 0 0;font-size:16px}
@@ -177,7 +173,6 @@ footer .logo{height:92px}
 footer .marca{stroke-width:8}
 @media(max-width:960px){.clips{grid-template-columns:minmax(0,1fr)}.disc-top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.release .wrap,.bio .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.bio-pic{position:static}.bio-pic img{aspect-ratio:1;object-position:50% 50%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}}
-@media(max-width:420px){.tl li{grid-template-columns:4.2em minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -223,7 +218,7 @@ footer .marca{stroke-width:8}
       <path d="M98 40V420Q98 488 82 543" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
       <rect x="78" y="2" width="44" height="52" rx="7" fill="url(#metal)"/><path d="M78 16h44M78 40h44" stroke="#4a4a4a" stroke-width="2"/>
       <circle cx="100" cy="100" r="27" fill="url(#metal)"/><circle cx="100" cy="100" r="11" fill="#2b2b2b"/>
-      <path d="M70 536l30 8-14 62-32-8z" fill="#0a0a0a" stroke="#8d8d8d" stroke-width="2"/><path d="M59 580l31 8-4 18-32-8z" fill="#6495ED"/>
+      <path d="M70 536l30 8-14 62-32-8z" fill="#0a0a0a" stroke="#8d8d8d" stroke-width="2"/><path d="M59 580l31 8-4 18-32-8z" fill="#d4d4d4"/>
     </g>
   </svg>
   <div class="capa-pe">
@@ -296,7 +291,7 @@ footer .marca{stroke-width:8}
     </figure>
     <div>
       <h2>Bio</h2>
-      <p class="first-p">Nevs é cantor, compositor, diretor musical e artista multidisciplinar. Nascido e criado em Nilópolis, na Baixada Fluminense do Rio de Janeiro, iniciou sua trajetória musical em 2019, com o lançamento do single “Jovens”, uma canção de tom político-social que marcou seu posicionamento como artista atento às questões raciais, sociais e culturais do Brasil.</p>
+      <p>Nevs é cantor, compositor, diretor musical e artista multidisciplinar. Nascido e criado em Nilópolis, na Baixada Fluminense do Rio de Janeiro, iniciou sua trajetória musical em 2019, com o lançamento do single “Jovens”, uma canção de tom político-social que marcou seu posicionamento como artista atento às questões raciais, sociais e culturais do Brasil.</p>
       <p>Ainda naquele ano, lançou seu primeiro projeto autoral, o EP “Coisa de Preto”, que abriu caminho para uma carreira marcada pelo lirismo afiado e pela musicalidade plural. Com cinco faixas, o trabalho aborda temas como racismo, hipersexualização, solidão da população negra e resistência cotidiana.</p>
       <p>Em 2022, apresentou seu segundo EP, “Manifesto”, um trabalho ousado e abertamente político. Com seis faixas, o projeto denuncia violências sociais, hipocrisias religiosas e a omissão institucional diante das populações negra e LGBTQIA+.</p>
       <p>Em 2023, lançou os singles “Gostoso Demais” e “Vacilação”, que marcaram o início de uma nova fase em sua carreira: mais pop, leve, sensual e voltada ao mainstream.</p>
@@ -306,14 +301,6 @@ footer .marca{stroke-width:8}
       <p>Na sequência, veio “AFTER”, EP colaborativo ao lado de EricBeatz, Bao e Donnar. Como desdobramento de “A Festa Nunca Acaba”, o projeto aprofunda tanto as questões temáticas quanto a identidade sonora do trabalho anterior, incorporando a bossa nova à mistura de R&amp;B e neo-soul que caracteriza sua música. O resultado é um retrato honesto da complexidade emocional contemporânea, que transita por afetos, vulnerabilidades, amadurecimento e novas possibilidades de conexão. Mais do que uma continuação, o EP reafirma sua disposição para experimentar, explorar novas leituras e traduzir sentimentos universais em uma obra direta, honesta e profundamente humana.</p>
       <p>Paralelamente à carreira autoral, também desenvolve um trabalho como compositor para outros artistas, tendo escrito canções para diferentes intérpretes. Sua atuação na música se estende ainda à direção musical. Em setembro de 2026, assinou a direção musical de “Izy Canta Gal”, espetáculo em homenagem à obra de Gal Costa, estrelado por Izy Castelano e estreado no Teatro Firjan SESI Caxias.</p>
       <p>Com mais de 250 mil reproduções no Spotify, segue construindo uma trajetória independente e plural, tendo a brasilidade como um dos pilares de sua identidade artística. Entre a experimentação contemporânea e o diálogo com diferentes tradições da música brasileira, sua obra reflete um artista em constante movimento, que encontra na liberdade criativa sua principal forma de expressão.</p>
-      <ol class="tl" aria-label="Linha do tempo">
-        <li><b>2019</b><span>Single “Jovens” e EP de estreia “Coisa de Preto”</span></li>
-        <li><b>2022</b><span>EP “Manifesto”, seis faixas abertamente políticas</span></li>
-        <li><b>2023</b><span>“Gostoso Demais / Vacilação” inaugura a fase pop</span></li>
-        <li><b>2024</b><span>Álbum colaborativo “A Festa Nunca Acaba”</span></li>
-        <li><b>2026</b><span>EP “AFTER” com EricBeatz, Bao e Donnar</span></li>
-        <li><b>Set 2026</b><span>Direção musical de “Izy Canta Gal”, no Teatro Firjan SESI Caxias</span></li>
-      </ol>
     </div>
   </div>
 </section>

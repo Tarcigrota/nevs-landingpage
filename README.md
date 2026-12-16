@@ -15,7 +15,7 @@ O trabalho de um artista independente fica espalhado: as músicas estão num app
 Uma página única que reúne tudo e leva o visitante a ouvir, seguir e entrar em contato:
 
 - **Início** — destaque para o lançamento mais recente.
-- **Biografia** — a trajetória do cantor, compositor e diretor musical de Nilópolis (RJ), com linha do tempo.
+- **Bio** — a trajetória do cantor, compositor e diretor musical de Nilópolis (RJ).
 - **Discografia** — capas dos lançamentos com links diretos para ouvir.
 - **Clipes e fotos** — galeria com o melhor do material visual.
 - **Redes oficiais** — Spotify, YouTube e Instagram em um toque.
